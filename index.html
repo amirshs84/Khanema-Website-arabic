@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتنا - متجر إلكتروني</title>
+    <link rel="icon" href="greenhouse-5050163.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span>تسجيل الدخول / التسجيل</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="login.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                تسجيل الدخول
+                            </a>
+                            <a href="register.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                التسجيل
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="البحث عن المنتجات: الاسم، الفئة، الكود...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="greenhouse-5050163.png" alt="شعار بيتنا">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        الفئات
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-image"></i>
+                                    لوحات جدارية
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#modern-art">لوحات زخرفية عصرية</a></li>
+                                    <li><a href="#modern-art">لوحات ديكور عصرية ومينيمالية</a></li>
+                                    <li><a href="#modern-art">لوحات غرف الأطفال والمراهقين</a></li>
+                                    <li><a href="#modern-art">لوحات متعددة القطع واللوحات</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-lightbulb"></i>
+                                    أباجورة وثريا
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#chandelier">ثريا معدنية عصرية</a></li>
+                                    <li><a href="#chandelier">ثريا كلاسيكية</a></li>
+                                    <li><a href="#chandelier">أباجورة طاولة</a></li>
+                                    <li><a href="#chandelier">مصباح جداري</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-bed"></i>
+                                    غرفة النوم
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#bedroom">طقم نوم كامل</a></li>
+                                    <li><a href="#bedroom">سرير مزدوج</a></li>
+                                    <li><a href="#bedroom">سرير فردي</a></li>
+                                    <li><a href="#bedroom">خزانة ودرج</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-star"></i>
+                                    إكسسوارات ديكور فاخرة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#special">ساعة جدارية</a></li>
+                                    <li><a href="#special">تمثال ومنحوتة</a></li>
+                                    <li><a href="#special">مزهرية وزهر اصطناعي</a></li>
+                                    <li><a href="#special">مرآة ديكور</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-chair"></i>
+                                    طاولة وكرسي
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#dining">طاولة طعام</a></li>
+                                    <li><a href="#dining">كرسي طعام</a></li>
+                                    <li><a href="#dining">طاولة مكتب</a></li>
+                                    <li><a href="#dining">كرسي مكتب</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-couch"></i>
+                                    صالة الجلوس
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#sofa-bed">أريكة مريحة</a></li>
+                                    <li><a href="#sofa-bed">أريكة سرير</a></li>
+                                    <li><a href="#special">طاولة أمام الأريكة</a></li>
+                                    <li><a href="#special">طاولة تلفزيون</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-home"></i>
+                                    البناء والفناء
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#shoe-rack">رف الأحذية</a></li>
+                                    <li><a href="#bookshelf">مكتبة كتب</a></li>
+                                    <li><a href="#special">شرفة ومظلة</a></li>
+                                    <li><a href="#special">أثاث الحديقة</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-cut"></i>
+                                    ستائر غرفة النوم والصالة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#special">ستائر غرفة النوم</a></li>
+                                    <li><a href="#special">ستائر الصالة</a></li>
+                                    <li><a href="#special">ستائر المطبخ</a></li>
+                                    <li><a href="#special">ستائر الحمام</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حسابي
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        المدونة
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        اتصل بنا
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="hero-section">
+                <!-- Main Slider -->
+                <div class="main-slider">
+                    <div class="slider-content active">
+                        <div class="slider-text">
+                            <h1 class="slider-title">الشراء بالتقسيط</h1>
+                            <h2 class="slider-subtitle">من بيتك</h2>
+                            <p class="slider-description">
+                                اشتر الآن، ادفع لاحقاً!
+                            </p>
+                            <div class="slider-tag">
+                                <i class="fas fa-star"></i>
+                                الشراء بالتقسيط من بيتنا
+                            </div>
+                        </div>
+                        <div class="slider-image">
+                            <img src="photo/main.jpg" alt="محفظة">
+                        </div>
+                        <div class="slider-navigation">
+                            <button class="slider-prev"><i class="fas fa-chevron-right"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-left"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Cards -->
+                <div class="product-cards">
+                    <!-- Card 1 -->
+                    <div class="product-card">
+                        <div class="card-content">
+                            <h3 class="card-title">أنواع الأسرة وطقم النوم</h3>
+                            <button class="card-btn">شراء</button>
+                        </div>
+                        <div class="card-image">
+                            <img src="photo/main3.jpg" alt="سرير وطقم نوم">
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="product-card">
+                        <div class="card-content">
+                            <h3 class="card-title">أنواع الساعات الجدارية الفاخرة</h3>
+                            <button class="card-btn">شراء</button>
+                        </div>
+                        <div class="card-image">
+                            <img src="photo/main2.jpg" alt="ساعة جدارية">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Product Sections -->
+        <div class="container">
+            <!-- تابلو دکوراتیو مدرن -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">لوحات ديكور عصرية</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="modern-art"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="modern-art"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="modern-art">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t5.jpg" alt="لوحة عصرية تجريدية">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوحة عصرية تجريدية</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,250,000 ريال</span>
+                            <span class="old-price">2,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t1.jpg" alt="لوحة طبيعة عصرية">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">لوحة طبيعة عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,550,000 ريال</span>
+                            <span class="old-price">3,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t2.jpg" alt="لوحة جدارية ثلاثية عصرية">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">لوحة جدارية ثلاثية عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,600,000 ريال</span>
+                            <span class="old-price">4,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t3.jpg" alt="لوحة وجه عصرية">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">لوحة وجه عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,660,000 ريال</span>
+                            <span class="old-price">2,800,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t4.jpg" alt="لوحة هندسية عصرية">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">لوحة هندسية عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,816,000 ريال</span>
+                            <span class="old-price">3,200,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t3.jpg" alt="لوحة عصرية بالأبيض والأسود">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">لوحة عصرية بالأبيض والأسود</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,668,000 ريال</span>
+                            <span class="old-price">2,900,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t5.jpg" alt="لوحة ملونة عصرية">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوحة ملونة عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,150,000 ريال</span>
+                            <span class="old-price">3,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/t1.jpg" alt="لوحة عصرية بسيطة">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">لوحة عصرية بسيطة</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,511,000 ريال</span>
+                            <span class="old-price">2,700,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- کالاهای ویژه -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">منتجات مميزة</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="special"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="special"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="special">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q6.jpg" alt="طاولة تلفزيون موديل نجمة">
+                            <span class="discount-badge">29%</span>
+                        </div>
+                        <h3 class="product-name">طاولة تلفزيون موديل نجمة</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,866,000 ريال</span>
+                            <span class="old-price">12,545,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k3.jpg" alt="مكتبة قهوة بسيطة">
+                            <span class="discount-badge">23%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة قهوة بسيطة</h3>
+                        <div class="product-price">
+                            <span class="current-price">11,375,000 ريال</span>
+                            <span class="old-price">15,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/main2.jpg" alt="ساعة جدارية بإضاءة">
+                            <span class="discount-badge">26%</span>
+                        </div>
+                        <h3 class="product-name">ساعة جدارية بإضاءة</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,604,000 ريال</span>
+                            <span class="old-price">6,240,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m3.jpg" alt="طقم سرير مزدوج أطلس">
+                            <span class="discount-badge">17%</span>
+                        </div>
+                        <h3 class="product-name">طقم سرير مزدوج أطلس</h3>
+                        <div class="product-price">
+                            <span class="current-price">11,692,000 ريال</span>
+                            <span class="old-price">14,112,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/c1.jpg" alt="ساعة جدارية قمر بإضاءة">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">ساعة جدارية قمر بإضاءة</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,089,000 ريال</span>
+                            <span class="old-price">5,781,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q9.jpg" alt="طاولة طعام DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 ريال</span>
+                            <span class="old-price">7,900,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j1.jpg" alt="خزانة نادي GLNF109">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name"> رف احذية حديث خشبي </h3>
+                        <div class="product-price">
+                            <span class="current-price">6,800,000 ريال</span>
+                            <span class="old-price">7,700,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m3.jpg" alt="سرير تقليدي لأربعة أشخاص Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي أربعة أشخاص Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 ريال</span>
+                            <span class="old-price">9,070,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- میز و صندلی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">طاولة وكرسي</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="dining"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="dining"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="dining">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q8.jpg" alt="طاولة طعام DTB43">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTB43</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 ريال</span>
+                            <span class="old-price">8,100,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q9.jpg" alt="طاولة طعام DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 ريال</span>
+                            <span class="old-price">7,928,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q7.jpg" alt="طاولة طعام DTKH35">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTKH35</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,000,000 ريال</span>
+                            <span class="old-price">7,700,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q10.jpg" alt="طاولة طعام دائرية DTB24">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام  DTB24</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 ريال</span>
+                            <span class="old-price">8,915,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q11.jpg" alt="طاولة طعام DTB53">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTB53</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 ريال</span>
+                            <span class="old-price">8,915,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q12.jpg" alt="طاولة وكرسي طعام موديل A12">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">طاولة وكرسي طعام موديل A12</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,200,000 ريال</span>
+                            <span class="old-price">10,450,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q13.jpg" alt="طاولة وكرسي خشبي عصرية">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">طاولة وكرسي خشبي عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,950,000 ريال</span>
+                            <span class="old-price">10,530,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q14.jpg" alt="طاولة طعام لستة أشخاص فاخرة">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام ستة أشخاص فاخرة</h3>
+                        <div class="product-price">
+                            <span class="current-price">12,300,000 ريال</span>
+                            <span class="old-price">15,000,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- سرویس خواب -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">طقم النوم</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bedroom"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bedroom"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bedroom">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m1.jpg" alt="سرير تقليدي 60*120 موديل TrK252">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي 60*120 موديل TrK252</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 ريال</span>
+                            <span class="old-price">9,070,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m2.jpg" alt="سرير مزدوج عصرية">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">سرير مزدوج عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,500,000 ريال</span>
+                            <span class="old-price">10,550,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m3.jpg" alt="سرير تقليدي لأربعة أشخاص Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي أربعة أشخاص Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 ريال</span>
+                            <span class="old-price">9,070,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m4.jpg" alt="سرير تقليدي مزدوج TrK290">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي مزدوج TrK290</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,678,970 ريال</span>
+                            <span class="old-price">9,330,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m5.jpg" alt="طقم نوم كامل عصرية">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">طقم نوم كامل عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">15,300,000 ريال</span>
+                            <span class="old-price">18,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/main3.jpg" alt="سرير أطفال موديل راهبان">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">سرير أطفال موديل راهبان</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,520,000 ريال</span>
+                            <span class="old-price">6,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m1.jpg" alt="طقم نوم مزدوج فاخر">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">طقم نوم مزدوج فاخر</h3>
+                        <div class="product-price">
+                            <span class="current-price">16,800,000 ريال</span>
+                            <span class="old-price">21,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m2.jpg" alt="سرير فردي عصرية">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">سرير فردي عصرية</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,160,000 ريال</span>
+                            <span class="old-price">7,000,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- لوستر فلزی مدرن -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">ثريا معدنية عصرية للصالة والمطبخ</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="chandelier"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="chandelier"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="chandelier">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l1.jpg" alt="ثريا سقفية موديل اليزه 4">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">ثريا سقفية موديل اليزه 4</h3>
+                        <div class="product-price">
+                            <span class="current-price">311,000 ريال</span>
+                            <span class="old-price">327,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l2.jpg" alt="ثريا معلقة بثلاثة أضواء">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">ثريا معلقة بثلاثة أضواء</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 ريال</span>
+                            <span class="old-price">2,777,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l3.jpg" alt="ثريا عصرية كود LF60">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">ثريا إم كي لايتينغ عصرية LF60</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 ريال</span>
+                            <span class="old-price">2,777,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l4.jpg" alt="ثريا سقفية عصرية S-w6">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">ثريا سقفية ام کی مدرن S-w6</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 ريال</span>
+                            <span class="old-price">2,777,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l5.jpg" alt="ثريا سقفية نخل 644">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">ثريا سقفية موديل نخل 644</h3>
+                        <div class="product-price">
+                            <span class="current-price">420,000 ريال</span>
+                            <span class="old-price">442,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l6.jpg" alt="لوستر مدرن N6604">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">ثريا إم كي لايتينغ عصرية N6604</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 ريال</span>
+                            <span class="old-price">2,777,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l1.jpg" alt="لوستر امیران مدرن ۷۷۰۱">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">ثريا أميران لايتينغ مدرن ۷۷۰۱</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,650,000 ريال</span>
+                            <span class="old-price">1,793,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/l2.jpg" alt="لوستر امیران D7701B">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">ثريا أميران لايتينغ D7701B</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,750,000 ريال</span>
+                            <span class="old-price">1,923,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- پرفروش‌ترین‌ها -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">الأكثر مبيعاً</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bestsellers"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bestsellers"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bestsellers">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q8.jpg" alt="میز ناهارخوری DTB43">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTB43</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 ريال</span>
+                            <span class="old-price">8,100,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j1.jpg" alt="کمد باشگاهی GLV106">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name"> رف احذية حديث خشبي </h3>
+                        <div class="product-price">
+                            <span class="current-price">7,500,000 ريال</span>
+                            <span class="old-price">8,330,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q11.jpg" alt="میز ناهارخوری DTB53">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTB53</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 ريال</span>
+                            <span class="old-price">8,915,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m4.jpg" alt="تخت سنتی دونفره TrK290">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي مزدوج TrK290</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,678,970 ريال</span>
+                            <span class="old-price">9,330,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q9.jpg" alt="میز ناهارخوری DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 ريال</span>
+                            <span class="old-price">7,928,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/q7.jpg" alt="میز ناهارخوری DTKH35">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">طاولة طعام DTKH35</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,000,000 ريال</span>
+                            <span class="old-price">7,700,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/m3.jpg" alt="تخت سنتی چهار نفره Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">سرير تقليدي أربعة أشخاص Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 ريال</span>
+                            <span class="old-price">9,070,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- مبل تختخواب‌شو -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">أريكة سرير</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="sofa-bed"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="sofa-bed"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="sofa-bed">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s1.jpg" alt="مبل تختخواب‌شو A1">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل A1</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,500,000 ريال</span>
+                            <span class="old-price">10,550,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s2.jpg" alt="مبل تختخواب‌شو B2">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل B2</h3>
+                        <div class="product-price">
+                            <span class="current-price">10,000,000 ريال</span>
+                            <span class="old-price">11,360,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s3.jpg" alt="مبل تختخواب‌شو C3">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل C3</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,800,000 ريال</span>
+                            <span class="old-price">9,565,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s4.jpg" alt="مبل تختخواب‌شو D4">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل D4</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,200,000 ريال</span>
+                            <span class="old-price">10,110,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s5.jpg" alt="مبل تختخواب‌شو E5">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل E5</h3>
+                        <div class="product-price">
+                            <span class="current-price">10,500,000 ريال</span>
+                            <span class="old-price">12,350,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s6.jpg" alt="مبل تختخواب‌شو F6">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل F6</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,800,000 ريال</span>
+                            <span class="old-price">10,890,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s7.jpg" alt="مبل تختخواب‌شو G7">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل G7</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,900,000 ريال</span>
+                            <span class="old-price">9,570,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/s8.jpg" alt="مبل تختخواب‌شو H8">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">أريكة سرير موديل H8</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,300,000 ريال</span>
+                            <span class="old-price">10,110,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- جاکفشی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">رف الأحذية</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="shoe-rack"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="shoe-rack"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="shoe-rack">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j1.jpg" alt="جاکفشی مدرن">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية حديث خشبي</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,530,000 ريال</span>
+                            <span class="old-price">1,800,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j2.jpg" alt="جاکفشی فلزی">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية معدني موديل A12</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,350,000 ريال</span>
+                            <span class="old-price">1,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j3.jpg" alt="جاکفشی دیواری">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية جداري حديث</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,760,000 ريال</span>
+                            <span class="old-price">2,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j4.jpg" alt="جاکفشی کمدی">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية خزانة فاخر</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,870,000 ريال</span>
+                            <span class="old-price">3,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j5.jpg" alt="جاکفشی ایستاده">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية قائم موديل B3</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,288,000 ريال</span>
+                            <span class="old-price">1,400,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j1.jpg" alt="جاکفشی چند منظوره">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية متعدد الأغراض</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,400,000 ريال</span>
+                            <span class="old-price">3,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j2.jpg" alt="جاکفشی مخفی">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية مخفي بباب</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,150,000 ريال</span>
+                            <span class="old-price">2,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/j3.jpg" alt="جاکفشی باکس دار">
+                            <span class="discount-badge">16%</span>
+                        </div>
+                        <h3 class="product-name">رف أحذية صندوقي حديث</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,890,000 ريال</span>
+                            <span class="old-price">2,250,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- کتابخانه چوبی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">مكتبة كتب خشبية</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bookshelf"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bookshelf"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bookshelf">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k1.jpg" alt="کتابخانه چوبی مدرن">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة خشبية حديثة</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,840,000 ريال</span>
+                            <span class="old-price">5,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k2.jpg" alt="کتابخانه دیواری">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة جدارية فاخرة</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,800,000 ريال</span>
+                            <span class="old-price">8,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k3.jpg" alt="کتابخانه کلاسیک">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة كلاسيكية خشب زان</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,200,000 ريال</span>
+                            <span class="old-price">8,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k4.jpg" alt="کتابخانه مدولار">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة موديلار قابلة للتغيير</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,330,000 ريال</span>
+                            <span class="old-price">6,500,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k1.jpg" alt="کتابخانه ایستاده">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة قائمة موديل A5</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,680,000 ريال</span>
+                            <span class="old-price">4,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k2.jpg" alt="کتابخانه کوچک">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة صغيرة مينيمال</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,400,000 ريال</span>
+                            <span class="old-price">3,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k3.jpg" alt="کتابخانه چند منظوره">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة متعددة الأغراض</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,300,000 ريال</span>
+                            <span class="old-price">5,000,000 ريال</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="photo/k4.jpg" alt="کتابخانه گوشه ای">
+                            <span class="discount-badge">16%</span>
+                        </div>
+                        <h3 class="product-name">مكتبة زاوية موفرة للمساحة</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,360,000 ريال</span>
+                            <span class="old-price">4,000,000 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>الأسعار المذكورة مقابل المنتجات محدثة ويتم التوصيل إلى جميع أنحاء البلاد من قبل شركات الشحن والبريد</p>
+                    <p>(ساعات عملنا من السبت إلى الأربعاء من الساعة <strong>9 إلى 17</strong> ويوم الخميس من الساعة <strong>9 إلى 12:30</strong>)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">معلومات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانين الإلغاء والإرجاع والشحن</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الخصوصية</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شروط الاستخدام</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> من نحن</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> خريطة الموقع</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمة العملاء</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> البحث</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الأخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> المدونة</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> منتجات جديدة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حسابك</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حسابي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> طلباتي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> العناوين</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سلة التسوق</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قائمة المفضلة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">تابعنا</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="إنستغرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تيليجرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساب">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="يوتيوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">النشرة الإخبارية</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...أدخل بريدك الإلكتروني" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراك</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>شراء إكسسوارات الديكور الرخيصة عبر الإنترنت في متجر بيتنا الإلكتروني</h3>
+                    <p>
+                        متجر بيتنا الإلكتروني، مع مراعاة ذوقك واحتياجاتك في شراء إكسسوارات الديكور، يسعى دائماً لتقديم أجود وأكثر المنتجات تنوعاً لشراء إكسسوارات الديكور الرخيصة والعالية الجودة، ومن هنا فإن أحد أهدافنا الرئيسية هو إزالة الوسطاء والتحكم في الأسعار مع الحفاظ على أعلى جودة لعملائنا الكرام.
+                    </p>
+                    <p>
+                        يمكنك شراء جميع أنواع إكسسوارات ديكور المنزل بما في ذلك الأباجورة والثريا، واللوحات الجدارية، والساعة، وطاولة التلفزيون، وأواني الطهي، أو الطاولة والكرسي ومئات الإكسسوارات الأخرى لمنزلك بأفضل جودة وأرخص سعر من موقع بيتنا، وتلقيها عند باب منزلك بثقة تامة من حيث الأداء وجودة المنتج. متجر بيتنا مع الحصول على <strong>شهادة الثقة الإلكترونية</strong> وفر الظروف لشراء إلكتروني مع راحة أكبر لعملائنا.
+                    </p>
+                    <p>
+                        نسعى دائماً لتقديم منتجات عالية الجودة بجانب السعر المناسب لعملائنا الكرام لتجربة ممتعة من شراء إكسسوارات ديكور المنزل. يتم توصيل جميع المنتجات إلى جميع أنحاء البلاد ولا توجد قيود على شحن البضائع إلى أي مكان في البلاد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="شهادة الثقة الإلكترونية">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="التنظيم">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 متجر بيتنا الإلكتروني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

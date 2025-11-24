@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حسابي - بيتنا</title>
+    <link rel="icon" href="greenhouse-5050163.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .dashboard-section {
+            padding: 50px 0;
+            min-height: 70vh;
+            background: #f5f5f5;
+        }
+        
+        .dashboard-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .dashboard-header {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .dashboard-greeting {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .dashboard-subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .dashboard-content {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 30px;
+        }
+        
+        .dashboard-sidebar {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            height: fit-content;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .sidebar-menu {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .sidebar-menu li {
+            margin-bottom: 5px;
+        }
+        
+        .sidebar-menu a,
+        .sidebar-menu button {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 20px;
+            color: #333;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s;
+            background: none;
+            border: none;
+            width: 100%;
+            font-size: 15px;
+            font-family: inherit;
+            cursor: pointer;
+            text-align: right;
+        }
+        
+        .sidebar-menu a:hover,
+        .sidebar-menu button:hover {
+            background: #f0f0f0;
+            color: #4CAF50;
+            padding-right: 25px;
+        }
+        
+        .sidebar-menu a.active {
+            background: #4CAF50;
+            color: white;
+        }
+        
+        .sidebar-menu i {
+            width: 20px;
+            text-align: center;
+            font-size: 18px;
+        }
+        
+        .dashboard-main {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .dashboard-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .info-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .info-label {
+            font-size: 13px;
+            color: #999;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .info-value {
+            font-size: 16px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .stat-card:nth-child(2) {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .stat-card:nth-child(3) {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .stat-card:nth-child(4) {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        
+        .stat-icon {
+            font-size: 36px;
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+        
+        .stat-value {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .logout-btn {
+            background: #f44336;
+            color: white;
+        }
+        
+        .logout-btn:hover {
+            background: #d32f2f;
+            color: white;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .dashboard-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .dashboard-sidebar {
+                order: 2;
+            }
+            
+            .dashboard-main {
+                order: 1;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span id="userNameDisplay">حسابك</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="dashboard.html" class="dropdown-item">
+                                <i class="fas fa-user-circle"></i>
+                                حسابي
+                            </a>
+                            <a href="#" class="dropdown-item" id="logoutLink">
+                                <i class="fas fa-sign-out-alt"></i>
+                                خروج
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="البحث عن المنتجات: الاسم، الفئة، الكود...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="greenhouse-5050163.png" alt="شعار بيتنا">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        الفئات
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-image"></i>
+                                    لوحات جدارية
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#modern-art">لوحات زخرفية عصرية</a></li>
+                                    <li><a href="index.html#modern-art">لوحات ديكور عصرية ومينيمالية</a></li>
+                                    <li><a href="index.html#modern-art">لوحات غرف الأطفال والمراهقين</a></li>
+                                    <li><a href="index.html#modern-art">لوحات متعددة القطع واللوحات</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-lightbulb"></i>
+                                    أباجورة وثريا
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#chandelier">ثريا معدنية عصرية</a></li>
+                                    <li><a href="index.html#chandelier">ثريا كلاسيكية</a></li>
+                                    <li><a href="index.html#chandelier">أباجورة طاولة</a></li>
+                                    <li><a href="index.html#chandelier">مصباح جداري</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-bed"></i>
+                                    غرفة النوم
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#bedroom">طقم نوم كامل</a></li>
+                                    <li><a href="index.html#bedroom">سرير مزدوج</a></li>
+                                    <li><a href="index.html#bedroom">سرير فردي</a></li>
+                                    <li><a href="index.html#bedroom">خزانة ودرج</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-star"></i>
+                                    إكسسوارات ديكور فاخرة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">ساعة جدارية</a></li>
+                                    <li><a href="index.html#special">تمثال ومنحوتة</a></li>
+                                    <li><a href="index.html#special">مزهرية وزهر اصطناعي</a></li>
+                                    <li><a href="index.html#special">مرآة ديكور</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-chair"></i>
+                                    طاولة وكرسي
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#dining">طاولة طعام</a></li>
+                                    <li><a href="index.html#dining">كرسي طعام</a></li>
+                                    <li><a href="index.html#dining">طاولة مكتب</a></li>
+                                    <li><a href="index.html#dining">كرسي مكتب</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-couch"></i>
+                                    صالة الجلوس
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#sofa-bed">أريكة مريحة</a></li>
+                                    <li><a href="index.html#sofa-bed">أريكة سرير</a></li>
+                                    <li><a href="index.html#special">طاولة أمام الأريكة</a></li>
+                                    <li><a href="index.html#special">طاولة تلفزيون</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-home"></i>
+                                    البناء والفناء
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#shoe-rack">رف الأحذية</a></li>
+                                    <li><a href="index.html#bookshelf">مكتبة كتب</a></li>
+                                    <li><a href="index.html#special">شرفة ومظلة</a></li>
+                                    <li><a href="index.html#special">أثاث الحديقة</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-cut"></i>
+                                    ستائر غرفة النوم والصالة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">ستائر غرفة النوم</a></li>
+                                    <li><a href="index.html#special">ستائر الصالة</a></li>
+                                    <li><a href="index.html#special">ستائر المطبخ</a></li>
+                                    <li><a href="index.html#special">ستائر الحمام</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حسابي
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        المدونة
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        اتصل بنا
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="dashboard-container">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1 class="dashboard-greeting" id="dashboardGreeting">
+                    <i class="fas fa-user-circle"></i>
+                    مرحباً، عزيزي المستخدم!
+                </h1>
+                <p class="dashboard-subtitle">مرحباً بك في لوحة تحكم بيتنا</p>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Sidebar -->
+                <div class="dashboard-sidebar">
+                    <ul class="sidebar-menu">
+                        <li>
+                            <a href="#profile" class="active">
+                                <i class="fas fa-user"></i>
+                                <span>معلومات الحساب</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="cart.html">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>سلة التسوق</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-box"></i>
+                                <span>طلباتي</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="wishlist.html">
+                                <i class="fas fa-heart"></i>
+                                <span>المفضلة</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>عناويني</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-comment-dots"></i>
+                                <span>مراجعاتي</span>
+                            </a>
+                        </li>
+                        <li>
+                            <button id="logoutBtn" class="logout-btn">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>تسجيل الخروج</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Main Content -->
+                <div class="dashboard-main">
+                    <h2 class="dashboard-title">
+                        <i class="fas fa-chart-line"></i>
+                        ملخص النشاط
+                    </h2>
+
+                    <!-- Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <div class="stat-value" id="totalOrders">0</div>
+                            <div class="stat-label">إجمالي الطلبات</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-value" id="pendingOrders">0</div>
+                            <div class="stat-label">قيد المعالجة</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="stat-value" id="wishlistCount">0</div>
+                            <div class="stat-label">المفضلة</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="stat-value" id="cartCount">0</div>
+                            <div class="stat-label">سلة التسوق</div>
+                        </div>
+                    </div>
+
+                    <h2 class="dashboard-title">
+                        <i class="fas fa-user-edit"></i>
+                        المعلومات الشخصية
+                    </h2>
+
+                    <!-- Info Grid -->
+                    <div class="info-grid" id="userInfoGrid">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Check if user is logged in
+        document.addEventListener('DOMContentLoaded', function() {
+            if (!UserAuth.isLoggedIn()) {
+                window.location.href = 'login.html';
+                return;
+            }
+
+            const currentUser = UserAuth.getCurrentUser();
+            const users = JSON.parse(localStorage.getItem('users')) || [];
+            const fullUserData = users.find(u => u.id === currentUser.userId);
+
+            // Update greeting
+            document.getElementById('dashboardGreeting').innerHTML = `
+                <i class="fas fa-user-circle"></i>
+                مرحباً، ${currentUser.firstName} ${currentUser.lastName}!
+            `;
+
+            // Update user name in header
+            document.getElementById('userNameDisplay').textContent = 
+                `${currentUser.firstName} ${currentUser.lastName}`;
+
+            // Update cart count
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const cartTotal = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cartCount').textContent = cartTotal;
+            document.querySelector('.badge').textContent = cartTotal;
+            
+            // Update wishlist count
+            const wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+            document.getElementById('wishlistCount').textContent = wishlist.length;
+            document.querySelector('.wishlist-badge').textContent = wishlist.length;
+
+            // Populate user info
+            if (fullUserData) {
+                const infoGrid = document.getElementById('userInfoGrid');
+                infoGrid.innerHTML = `
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-user"></i>
+                            الاسم
+                        </div>
+                        <div class="info-value">${fullUserData.firstName}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-user"></i>
+                            اللقب
+                        </div>
+                        <div class="info-value">${fullUserData.lastName}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-phone"></i>
+                            رقم الهاتف
+                        </div>
+                        <div class="info-value">${fullUserData.mobile}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-envelope"></i>
+                            البريد الإلكتروني
+                        </div>
+                        <div class="info-value">${fullUserData.email}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-map-marker-alt"></i>
+                            المحافظة
+                        </div>
+                        <div class="info-value">${fullUserData.province}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-city"></i>
+                            المدينة
+                        </div>
+                        <div class="info-value">${fullUserData.city}</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">
+                            <i class="fas fa-mail-bulk"></i>
+                            الرمز البريدي
+                        </div>
+                        <div class="info-value">${fullUserData.postalCode}</div>
+                    </div>
+                    <div class="info-card" style="grid-column: 1/-1;">
+                        <div class="info-label">
+                            <i class="fas fa-home"></i>
+                            العنوان
+                        </div>
+                        <div class="info-value">${fullUserData.address}</div>
+                    </div>
+                `;
+            }
+
+            // Logout functionality
+            document.getElementById('logoutBtn').addEventListener('click', function() {
+                if (confirm('هل أنت متأكد أنك تريد تسجيل الخروج؟')) {
+                    UserAuth.logout();
+                    window.location.href = 'index.html';
+                }
+            });
+
+            document.getElementById('logoutLink').addEventListener('click', function(e) {
+                e.preventDefault();
+                if (confirm('هل أنت متأكد أنك تريد تسجيل الخروج؟')) {
+                    UserAuth.logout();
+                    window.location.href = 'index.html';
+                }
+            });
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>الأسعار المذكورة مقابل المنتجات محدثة ويتم التوصيل إلى جميع أنحاء البلاد من قبل شركات الشحن والبريد</p>
+                    <p>(ساعات عملنا من السبت إلى الأربعاء من الساعة <strong>9 إلى 17</strong> ويوم الخميس من الساعة <strong>9 إلى 12:30</strong>)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">معلومات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانين الإلغاء والإرجاع والشحن</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الخصوصية</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شروط الاستخدام</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> من نحن</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> خريطة الموقع</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمة العملاء</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> البحث</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الأخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> المدونة</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> منتجات جديدة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حسابك</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حسابي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> طلباتي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> العناوين</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سلة التسوق</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قائمة المفضلة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">تابعنا</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="إنستغرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تيليجرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساپ">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="يوتيوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">النشرة الإخبارية</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...أدخل بريدك الإلكتروني" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراك</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>شراء إكسسوارات الديكور الرخيصة عبر الإنترنت في متجر بيتنا الإلكتروني</h3>
+                    <p>
+                        متجر بيتنا الإلكتروني، مع مراعاة ذوقك واحتياجاتك في شراء إكسسوارات الديكور، يسعى دائماً لتقديم أجود وأكثر المنتجات تنوعاً لشراء إكسسوارات الديكور الرخيصة والعالية الجودة، ومن هنا فإن أحد أهدافنا الرئيسية هو إزالة الوسطاء والتحكم في الأسعار مع الحفاظ على أعلى جودة لعملائنا الكرام.
+                    </p>
+                    <p>
+                        يمكنك شراء جميع أنواع إكسسوارات ديكور المنزل بما في ذلك الأباجورة والثريا، واللوحات الجدارية، والساعة، وطاولة التلفزيون، وأواني الطهي، أو الطاولة والكرسي ومئات الإكسسوارات الأخرى لمنزلك بأفضل جودة وأرخص سعر من موقع بيتنا، وتلقيها عند باب منزلك بثقة تامة من حيث الأداء وجودة المنتج. متجر بيتنا مع الحصول على <strong>شهادة الثقة الإلكترونية</strong> وفر الظروف لشراء إلكتروني مع راحة أكبر لعملائنا.
+                    </p>
+                    <p>
+                        نسعى دائماً لتقديم منتجات عالية الجودة بجانب السعر المناسب لعملائنا الكرام لتجربة ممتعة من شراء إكسسوارات ديكور المنزل. يتم توصيل جميع المنتجات إلى جميع أنحاء البلاد ولا توجد قيود على شحن البضائع إلى أي مكان في البلاد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="شهادة الثقة الإلكترونية">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="التنظيم">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 متجر بيتنا الإلكتروني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

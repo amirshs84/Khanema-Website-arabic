@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - بيتنا</title>
+    <link rel="icon" href="greenhouse-5050163.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span>تسجيل الدخول / التسجيل</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="login.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                تسجيل الدخول
+                            </a>
+                            <a href="register.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                التسجيل
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="البحث عن المنتجات: الاسم، الفئة، الكود...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="greenhouse-5050163.png" alt="شعار بيتنا">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        الفئات
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-image"></i>
+                                    لوحات جدارية
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#modern-art">لوحات زخرفية عصرية</a></li>
+                                    <li><a href="index.html#modern-art">لوحات ديكور عصرية ومينيمالية</a></li>
+                                    <li><a href="index.html#modern-art">لوحات غرف الأطفال والمراهقين</a></li>
+                                    <li><a href="index.html#modern-art">لوحات متعددة القطع واللوحات</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-lightbulb"></i>
+                                    أباجورة وثريا
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#chandelier">ثريا معدنية عصرية</a></li>
+                                    <li><a href="index.html#chandelier">ثريا كلاسيكية</a></li>
+                                    <li><a href="index.html#chandelier">أباجورة طاولة</a></li>
+                                    <li><a href="index.html#chandelier">مصباح جداري</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-bed"></i>
+                                    غرفة النوم
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#bedroom">طقم نوم كامل</a></li>
+                                    <li><a href="index.html#bedroom">سرير مزدوج</a></li>
+                                    <li><a href="index.html#bedroom">سرير فردي</a></li>
+                                    <li><a href="index.html#bedroom">خزانة ودرج</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-star"></i>
+                                    إكسسوارات ديكور فاخرة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">ساعة جدارية</a></li>
+                                    <li><a href="index.html#special">تمثال ومنحوتة</a></li>
+                                    <li><a href="index.html#special">مزهرية وزهر اصطناعي</a></li>
+                                    <li><a href="index.html#special">مرآة ديكور</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-chair"></i>
+                                    طاولة وكرسي
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#dining">طاولة طعام</a></li>
+                                    <li><a href="index.html#dining">كرسي طعام</a></li>
+                                    <li><a href="index.html#dining">طاولة مكتب</a></li>
+                                    <li><a href="index.html#dining">كرسي مكتب</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-couch"></i>
+                                    صالة الجلوس
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#sofa-bed">أريكة مريحة</a></li>
+                                    <li><a href="index.html#sofa-bed">أريكة سرير</a></li>
+                                    <li><a href="index.html#special">طاولة أمام الأريكة</a></li>
+                                    <li><a href="index.html#special">طاولة تلفزيون</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-home"></i>
+                                    البناء والفناء
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#shoe-rack">رف الأحذية</a></li>
+                                    <li><a href="index.html#bookshelf">مكتبة كتب</a></li>
+                                    <li><a href="index.html#special">شرفة ومظلة</a></li>
+                                    <li><a href="index.html#special">أثاث الحديقة</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-cut"></i>
+                                    ستائر غرفة النوم والصالة
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">ستائر غرفة النوم</a></li>
+                                    <li><a href="index.html#special">ستائر الصالة</a></li>
+                                    <li><a href="index.html#special">ستائر المطبخ</a></li>
+                                    <li><a href="index.html#special">ستائر الحمام</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حسابي
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        المدونة
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        اتصل بنا
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-wrapper">
+                <div class="login-header">
+                    <div class="login-logo">
+                        <img src="greenhouse-5050163.png" alt="شعار">
+                    </div>
+                    <h1 class="login-title">تسجيل الدخول إلى حسابك</h1>
+                    <p class="login-subtitle">مرحباً بك في بيتنا</p>
+                </div>
+
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">
+                            البريد الإلكتروني أو رقم الهاتف
+                            <span class="required">*</span>
+                        </label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-user"></i>
+                            <input 
+                                type="text" 
+                                id="loginEmail" 
+                                name="loginEmail" 
+                                class="form-input" 
+                                placeholder="example@email.com أو 09123456789"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">
+                            كلمة المرور
+                            <span class="required">*</span>
+                        </label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input 
+                                type="password" 
+                                id="loginPassword" 
+                                name="loginPassword" 
+                                class="form-input" 
+                                placeholder="أدخل كلمة المرور"
+                                required
+                                minlength="8"
+                            >
+                            <button type="button" class="toggle-password-btn" data-target="loginPassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" id="rememberMe" name="rememberMe">
+                            <span>تذكرني</span>
+                        </label>
+                        <a href="#" class="forgot-password">هل نسيت كلمة المرور؟</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        تسجيل الدخول
+                    </button>
+
+                    <div class="divider">
+                        <span>أو</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="social-btn google">
+                            <i class="fab fa-google"></i>
+                            تسجيل الدخول بحساب جوجل
+                        </button>
+                    </div>
+
+                    <div class="register-prompt">
+                        <p>ليس لديك حساب بعد؟</p>
+                        <a href="register.html" class="register-link">
+                            <i class="fas fa-user-plus"></i>
+                            تسجيل عميل جديد
+                        </a>
+                    </div>
+                </form>
+
+                <div class="login-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <p>تسجيل دخول آمن ومضمون</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <p>تتبع الطلبات</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <p>عرض سجل المشتريات</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-percent"></i>
+                        </div>
+                        <p>الوصول إلى العروض الخاصة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Toggle password visibility
+        document.querySelectorAll('.toggle-password-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const targetId = this.getAttribute('data-target');
+                const input = document.getElementById(targetId);
+                const icon = this.querySelector('i');
+                
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.classList.remove('fa-eye');
+                    icon.classList.add('fa-eye-slash');
+                } else {
+                    input.type = 'password';
+                    icon.classList.remove('fa-eye-slash');
+                    icon.classList.add('fa-eye');
+                }
+            });
+        });
+
+        // Login form submission
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const mobileOrEmail = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            const remember = document.getElementById('rememberMe').checked;
+            
+            // Try login with UserAuth system
+            const result = UserAuth.login(mobileOrEmail, password);
+            
+            if (result.success) {
+                // Show success notification
+                const notification = document.createElement('div');
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 100px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    background: linear-gradient(135deg, #4CAF50, #45a049);
+                    color: white;
+                    padding: 20px 40px;
+                    border-radius: 10px;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                    z-index: 10000;
+                    font-weight: 600;
+                    font-size: 16px;
+                    animation: slideDown 0.3s ease-out;
+                `;
+                notification.innerHTML = `
+                    <i class="fas fa-check-circle"></i>
+                    مرحباً ${result.user.firstName} ${result.user.lastName}!
+                `;
+                document.body.appendChild(notification);
+                
+                // Redirect to dashboard after 1.5 seconds
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1500);
+            } else {
+                // Show error notification
+                const notification = document.createElement('div');
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 100px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    background: linear-gradient(135deg, #f44336, #d32f2f);
+                    color: white;
+                    padding: 20px 40px;
+                    border-radius: 10px;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                    z-index: 10000;
+                    font-weight: 600;
+                    font-size: 16px;
+                `;
+                notification.innerHTML = `
+                    <i class="fas fa-exclamation-circle"></i>
+                    ${result.message}
+                `;
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.remove();
+                }, 3000);
+            }
+        });
+
+        // User dropdown menu
+        const userMenu = document.querySelector('.user-menu');
+        if (userMenu) {
+            userMenu.addEventListener('click', function(e) {
+                e.stopPropagation();
+                this.classList.toggle('active');
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function() {
+                userMenu.classList.remove('active');
+            });
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>الأسعار المذكورة مقابل المنتجات محدثة ويتم التوصيل إلى جميع أنحاء البلاد من قبل شركات الشحن والبريد</p>
+                    <p>(ساعات عملنا من السبت إلى الأربعاء من الساعة <strong>9 إلى 17</strong> ويوم الخميس من الساعة <strong>9 إلى 12:30</strong>)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">معلومات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانين الإلغاء والإرجاع والشحن</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الخصوصية</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شروط الاستخدام</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> من نحن</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> اتصل بنا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> خريطة الموقع</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمة العملاء</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> البحث</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> الأخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> المدونة</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> منتجات جديدة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حسابك</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حسابي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> طلباتي</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> العناوين</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سلة التسوق</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قائمة المفضلة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">تابعنا</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="إنستغرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تيليجرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساب">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="يوتيوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">النشرة الإخبارية</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...أدخل بريدك الإلكتروني" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراك</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>شراء إكسسوارات الديكور الرخيصة عبر الإنترنت في متجر بيتنا الإلكتروني</h3>
+                    <p>
+                        متجر بيتنا الإلكتروني، مع مراعاة ذوقك واحتياجاتك في شراء إكسسوارات الديكور، يسعى دائماً لتقديم أجود وأكثر المنتجات تنوعاً لشراء إكسسوارات الديكور الرخيصة والعالية الجودة، ومن هنا فإن أحد أهدافنا الرئيسية هو إزالة الوسطاء والتحكم في الأسعار مع الحفاظ على أعلى جودة لعملائنا الكرام.
+                    </p>
+                    <p>
+                        يمكنك شراء جميع أنواع إكسسوارات ديكور المنزل بما في ذلك الأباجورة والثريا، واللوحات الجدارية، والساعة، وطاولة التلفزيون، وأواني الطهي، أو الطاولة والكرسي ومئات الإكسسوارات الأخرى لمنزلك بأفضل جودة وأرخص سعر من موقع بيتنا، وتلقيها عند باب منزلك بثقة تامة من حيث الأداء وجودة المنتج. متجر بيتنا مع الحصول على <strong>شهادة الثقة الإلكترونية</strong> وفر الظروف لشراء إلكتروني مع راحة أكبر لعملائنا.
+                    </p>
+                    <p>
+                        نسعى دائماً لتقديم منتجات عالية الجودة بجانب السعر المناسب لعملائنا الكرام لتجربة ممتعة من شراء إكسسوارات ديكور المنزل. يتم توصيل جميع المنتجات إلى جميع أنحاء البلاد ولا توجد قيود على شحن البضائع إلى أي مكان في البلاد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="شهادة الثقة الإلكترونية">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="التنظيم">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 متجر بيتنا الإلكتروني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
